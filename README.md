@@ -18,8 +18,6 @@
 
 I am a **PhD researcher in Computational Mathematics** at the **School of Mathematics and Statistics, Central South University (CSU), Changsha, China**.
 
-My research focuses on the development, mathematical analysis, and implementation of efficient iterative algorithms for solving large-scale nonlinear equations and optimization problems.
-
 I am particularly interested in designing accelerated numerical methods with strong theoretical convergence properties and practical computational efficiency. My research combines mathematical analysis with computational experiments and real-world applications in image restoration, signal processing, machine learning, and motion control.
 
 ## Research Interests
